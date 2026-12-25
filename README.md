@@ -2,7 +2,7 @@
 Подпись и установка iPA файлов на iPhone (iOS)
 <div align="center">
 
-<img src="assets/logo.png" alt="Kold1 (молот)" width="140">
+<img src="assets/logo.PNG" alt="Kold1 (молот)" width="140">
 
 # 🔨 Kold1
 
