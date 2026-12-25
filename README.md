@@ -1,5 +1,4 @@
-# Kold1
-Подпись и установка iPA файлов на iPhone (iOS)
+
 <div align="center">
 
 <img src="logo.PNG" alt="Kold1 (молот)" width="140">
